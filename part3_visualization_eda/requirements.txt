@@ -1,0 +1,13 @@
+# Libraries for Part 3 (tested with pandas 2.2 / 3.0 and Matplotlib 3.8 / 3.11)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+plotly>=5.18
+nbformat>=5.7
+
+# To run the notebook
+notebook>=7.0
+ipykernel>=6.0
+
+# Optional: lets the notebook also save the two Plotly charts as .png (needs Chrome installed)
+kaleido>=0.2.1
