@@ -1,4 +1,3 @@
-# trendpulse
 # 📈 TrendPulse - Trending YouTube Video Statistics
 
 ![Python](https://img.shields.io/badge/Python-pandas%20%7C%20NumPy-3776AB?logo=python&logoColor=white)
